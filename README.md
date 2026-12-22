@@ -54,7 +54,7 @@ cd EPGstudio &amp;&amp; uv sync &amp;&amp; uv run epg-studio</pre>
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/dankunk/omarchy-black-moss-theme">
-          <img src="assets/black-moss-loop.gif?v=1" alt="Black Moss Omarchy theme looping intro animations: Suminagashi Topo and Pulsar Waves" width="100%">
+          <img src="assets/black-moss-loop.gif?v=2" alt="Black Moss Omarchy theme looping intro animations: Suminagashi Topo and Dragonfly Wing" width="100%">
         </a>
       </p>
       <h3><a href="https://github.com/dankunk/omarchy-black-moss-theme">omarchy-black-moss-theme</a></h3>
