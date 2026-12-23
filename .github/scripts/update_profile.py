@@ -337,6 +337,10 @@ def render_radar(t, radar_vals, cx=1025, cy=218, radius=132):
             f'      <text x="{lx + dx:.1f}" y="{ly + dy + 17:.1f}" text-anchor="{anchor}" class="mono" font-size="12" fill="{t["fg_dim"]}">{val}</text>'
         )
 
+    elems.append(
+        f'      <text x="{cx}" y="{cy + radius + 54:.1f}" text-anchor="middle" class="mono" font-size="11.5" fill="{t["muted"]}">past year · PRs = opened (all states)</text>'
+    )
+
     return "\n".join(elems)
 
 
@@ -373,10 +377,13 @@ def render_donut(t, langs, cx=168, cy=650, r_out=112, r_in=62):
         angle = end
 
     elems.append(
-        f'      <text x="{cx}" y="{cy - 4}" text-anchor="middle" class="mono" font-size="13" fill="{t["fg_dim"]}">commits</text>'
+        f'      <text x="{cx}" y="{cy - 10}" text-anchor="middle" class="mono" font-size="12.5" fill="{t["fg_dim"]}">commits</text>'
     )
     elems.append(
-        f'      <text x="{cx}" y="{cy + 16}" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="{t["fg_bright"]}">{total}</text>'
+        f'      <text x="{cx}" y="{cy + 12}" text-anchor="middle" class="mono" font-size="21" font-weight="700" fill="{t["fg_bright"]}">{total}</text>'
+    )
+    elems.append(
+        f'      <text x="{cx}" y="{cy + 28}" text-anchor="middle" class="mono" font-size="10.5" fill="{t["muted"]}">past year</text>'
     )
 
     lx = 314
@@ -508,7 +515,9 @@ def render_gitblock(mode, data):
     radar_svg = render_radar(t, data["radar"])
     donut_svg = render_donut(t, data["langs"])
     lego_svg = render_2x2_lego_grid(t, data["weeks"])
-    date_str = f"{data['start']} / {data['end']}"
+    date_str = f"past year · {data['start']} / {data['end']}"
+    star_lbl = "star" if data["stars"] == 1 else "stars"
+    fork_lbl = "fork" if data["forks"] == 1 else "forks"
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" role="img" aria-label="GitHub 3D 2x2 Lego contribution graph with language donut chart and activity radar chart: {data['total']} contributions">
   <defs>
@@ -561,18 +570,24 @@ def render_gitblock(mode, data):
     </g>
 
     <g id="summary-row">
-      <text x="530" y="814" text-anchor="end" class="sans" font-size="34" font-weight="800" fill="{t['fg_bright']}">{data['total']}</text>
-      <text x="542" y="813" text-anchor="start" class="sans" font-size="24" fill="{t['fg_dim']}">contributions</text>
+      <text x="415" y="808" text-anchor="end" class="sans" font-size="31" font-weight="800" fill="{t['fg_bright']}">{data['total']}</text>
+      <text x="425" y="807" text-anchor="start" class="sans" font-size="21" fill="{t['fg_dim']}">contributions</text>
+      <text x="462" y="827" text-anchor="middle" class="mono" font-size="11.5" fill="{t['muted']}">past year</text>
 
-      <g transform="translate(724, 786) scale(1.95)">
+      <line x1="576" y1="782" x2="576" y2="824" stroke="{t['border']}" stroke-width="1.2"/>
+
+      <g transform="translate(600, 783) scale(1.65)">
         <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z" fill="{t['yellow']}"/>
       </g>
-      <text x="765" y="814" text-anchor="start" class="sans" font-size="33" font-weight="700" fill="{t['fg_bright']}">{data['stars']}</text>
+      <text x="633" y="808" text-anchor="start" class="sans" font-size="30" font-weight="700" fill="{t['fg_bright']}">{data['stars']}</text>
+      <text x="660" y="807" text-anchor="start" class="sans" font-size="20" fill="{t['fg_dim']}">{star_lbl}</text>
 
-      <g transform="translate(822, 786) scale(1.95)">
+      <g transform="translate(730, 783) scale(1.65)">
         <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z" fill="{t['green']}"/>
       </g>
-      <text x="859" y="814" text-anchor="start" class="sans" font-size="33" font-weight="700" fill="{t['fg_bright']}">{data['forks']}</text>
+      <text x="762" y="808" text-anchor="start" class="sans" font-size="30" font-weight="700" fill="{t['fg_bright']}">{data['forks']}</text>
+      <text x="789" y="807" text-anchor="start" class="sans" font-size="20" fill="{t['fg_dim']}">{fork_lbl}</text>
+      <text x="717" y="827" text-anchor="middle" class="mono" font-size="11.5" fill="{t['muted']}">all-time · public non-fork repos</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" stroke="{t['border']}" stroke-width="1.5"/>

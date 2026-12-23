@@ -132,9 +132,9 @@ cd EPGstudio &amp;&amp; uv sync &amp;&amp; uv run epg-studio</pre>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg?v=1">
-    <img alt="3D 2x2 Lego contribution graph, language donut chart, and activity radar chart" src="assets/contributions-dark.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg?v=2">
+    <img alt="3D 2x2 Lego contribution graph, language donut chart, and activity radar chart" src="assets/contributions-dark.svg?v=2" width="100%">
   </picture>
 </p>
 
