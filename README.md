@@ -141,6 +141,7 @@ cd EPGstudio &amp;&amp; uv sync &amp;&amp; uv run epg-studio</pre>
 <!-- PR_TABLE:START -->
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
+| [`omacom/omarchy`](https://github.com/omacom/omarchy/pull/24377) | Show muted headphone glyph in bar, audio panel, and volume OSD (`#24377`) | ![Open](https://img.shields.io/badge/PR-open-b58e4c?style=flat-square&labelColor=0d110e) |
 | [`HySonLab/ML4Insects`](https://github.com/HySonLab/ML4Insects/pull/12) | Release 0.0.24 (`#12`), Fix early stopping (`#11`), Read hourly recording files in order (`#10`), Fix PyTorch security vulnerabilities (torch 2.3.1 -> 2.13.0) (`#8`) | ![Merged](https://img.shields.io/badge/PRs-merged-8fb874?style=flat-square&labelColor=0d110e) |
 | [`cliamp/provider-ytmusic`](https://github.com/cliamp/provider-ytmusic/pull/4) | fix(cookie): add TrackPager support and 500-item batching for large playlists (`#4`), docs: document Linux browser+keyring syntax for cookies_from (`#3`) | ![Open](https://img.shields.io/badge/PRs-open-b58e4c?style=flat-square&labelColor=0d110e) |
 | [`omacom/omarchy-site`](https://github.com/omacom/omarchy-site/pull/957) | Add Agro Punk theme (`#957`) | ![Merged](https://img.shields.io/badge/PR-merged-8fb874?style=flat-square&labelColor=0d110e) |
