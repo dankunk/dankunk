@@ -34,7 +34,7 @@
 
     <rect x="28" y="24" width="10" height="10" rx="2" fill="#8fb874"/>
     <text x="46" y="34" class="mono" font-size="14" fill="#6e876c">contributions.svg</text>
-    <text x="1250" y="34" text-anchor="end" class="mono" font-size="16" fill="#6e876c">past year · 2025-12-21 / 2026-12-25</text>
+    <text x="1250" y="34" text-anchor="end" class="mono" font-size="16" fill="#6e876c">past year · 2025-12-21 / 2026-12-26</text>
 
     <g id="lego-grid">
       <polygon points="31.4,221.6 1018.0,791.8 1018.0,803.8 31.4,233.6" fill="#060907" stroke="#2b4031" stroke-width="0.9"/>
@@ -3630,6 +3630,15 @@
       <ellipse cx="991.7" cy="728.9" rx="3.34" ry="1.90" fill="#5c8553" stroke="#7ea875" stroke-width="0.6"/>
       <path d="M996.7,736.5 L996.7,733.8 A3.34,1.90 0 0 0 1003.4,733.8 L1003.4,736.5 A3.34,1.90 0 0 1 996.7,736.5 Z" fill="#486b41" stroke="#365231" stroke-width="0.45"/>
       <ellipse cx="1000.1" cy="733.8" rx="3.34" ry="1.90" fill="#5c8553" stroke="#7ea875" stroke-width="0.6"/>
+      <polygon points="1020.3,769.5 1037.2,779.3 1018.1,790.3 1001.2,780.5" fill="#151f18" stroke="#060907" stroke-width="0.65"/>
+      <path d="M1016.7,774.7 L1016.7,772.3 A3.05,1.74 0 0 0 1022.8,772.3 L1022.8,774.7 A3.05,1.74 0 0 1 1016.7,774.7 Z" fill="#101812" stroke="#0b110d" stroke-width="0.45"/>
+      <ellipse cx="1019.7" cy="772.3" rx="3.05" ry="1.74" fill="#151f18" stroke="#26382b" stroke-width="0.6"/>
+      <path d="M1025.1,779.6 L1025.1,777.1 A3.05,1.74 0 0 0 1031.2,777.1 L1031.2,779.6 A3.05,1.74 0 0 1 1025.1,779.6 Z" fill="#101812" stroke="#0b110d" stroke-width="0.45"/>
+      <ellipse cx="1028.1" cy="777.1" rx="3.05" ry="1.74" fill="#151f18" stroke="#26382b" stroke-width="0.6"/>
+      <path d="M1007.2,780.2 L1007.2,777.7 A3.05,1.74 0 0 0 1013.3,777.7 L1013.3,780.2 A3.05,1.74 0 0 1 1007.2,780.2 Z" fill="#101812" stroke="#0b110d" stroke-width="0.45"/>
+      <ellipse cx="1010.3" cy="777.7" rx="3.05" ry="1.74" fill="#151f18" stroke="#26382b" stroke-width="0.6"/>
+      <path d="M1015.6,785.1 L1015.6,782.6 A3.05,1.74 0 0 0 1021.7,782.6 L1021.7,785.1 A3.05,1.74 0 0 1 1015.6,785.1 Z" fill="#101812" stroke="#0b110d" stroke-width="0.45"/>
+      <ellipse cx="1018.7" cy="782.6" rx="3.05" ry="1.74" fill="#151f18" stroke="#26382b" stroke-width="0.6"/>
     </g>
 
     <g id="radar-chart">
