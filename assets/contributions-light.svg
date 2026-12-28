@@ -34,7 +34,7 @@
 
     <rect x="28" y="24" width="10" height="10" rx="2" fill="#3f6e33"/>
     <text x="46" y="34" class="mono" font-size="14" fill="#4d6350">contributions.svg</text>
-    <text x="1250" y="34" text-anchor="end" class="mono" font-size="16" fill="#4d6350">past year · 2025-12-28 / 2026-12-27</text>
+    <text x="1250" y="34" text-anchor="end" class="mono" font-size="16" fill="#4d6350">past year · 2025-12-28 / 2026-12-28</text>
 
     <g id="lego-grid">
       <polygon points="31.4,221.6 1018.0,791.8 1018.0,803.8 31.4,233.6" fill="#bab5a6" stroke="#b8c2ac" stroke-width="0.9"/>
@@ -3419,6 +3419,15 @@
       <ellipse cx="898.7" cy="713.2" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
       <path d="M904.0,720.6 L904.0,718.1 A3.05,1.74 0 0 0 910.1,718.1 L910.1,720.6 A3.05,1.74 0 0 1 904.0,720.6 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
       <ellipse cx="907.1" cy="718.1" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
+      <polygon points="1125.3,708.7 1142.2,718.5 1123.1,729.6 1106.2,719.8" fill="#e4e0d2" stroke="#bab5a6" stroke-width="0.65"/>
+      <path d="M1121.7,714.0 L1121.7,711.5 A3.05,1.74 0 0 0 1127.8,711.5 L1127.8,714.0 A3.05,1.74 0 0 1 1121.7,714.0 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
+      <ellipse cx="1124.7" cy="711.5" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
+      <path d="M1130.1,718.8 L1130.1,716.3 A3.05,1.74 0 0 0 1136.2,716.3 L1136.2,718.8 A3.05,1.74 0 0 1 1130.1,718.8 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
+      <ellipse cx="1133.1" cy="716.3" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
+      <path d="M1112.2,719.5 L1112.2,717.0 A3.05,1.74 0 0 0 1118.3,717.0 L1118.3,719.5 A3.05,1.74 0 0 1 1112.2,719.5 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
+      <ellipse cx="1115.3" cy="717.0" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
+      <path d="M1120.6,724.3 L1120.6,721.8 A3.05,1.74 0 0 0 1126.7,721.8 L1126.7,724.3 A3.05,1.74 0 0 1 1120.6,724.3 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
+      <ellipse cx="1123.7" cy="721.8" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
       <polygon points="1085.7,710.1 1102.6,719.9 1083.5,731.0 1066.6,721.2" fill="#e4e0d2" stroke="#bab5a6" stroke-width="0.65"/>
       <path d="M1082.1,715.4 L1082.1,712.9 A3.05,1.74 0 0 0 1088.2,712.9 L1088.2,715.4 A3.05,1.74 0 0 1 1082.1,715.4 Z" fill="#d4d0c2" stroke="#c4bfb0" stroke-width="0.45"/>
       <ellipse cx="1085.1" cy="712.9" rx="3.05" ry="1.74" fill="#e4e0d2" stroke="#f0ece0" stroke-width="0.6"/>
